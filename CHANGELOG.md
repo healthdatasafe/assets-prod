@@ -6,6 +6,9 @@ referenced by `hds.ngo` service-info → `assets.definitions`. The `version` fie
 
 ## Unreleased
 
+- `apps/list.json` 2026-12-02.1: the `bridge-cyclefeminin` entry is named "Cyclefeminin" (was lowercase
+  "cyclefeminin") in its `name`, `description` and `consentMessage`, as the consent and "Welcome back" screens show
+  it. Ids unchanged.
 - New `smart/brands.json`: SMART App Launch 2.2.0 User-access Brand Bundle for Health Data Safe, one brand with the
   Switzerland and USA FHIR R4 endpoints (`https://auth-{ch,us}.api.datasafe.dev/adapter/fhir/r4`), portal
   `https://account.hds.ngo`. Not referenced from `index.json`; `apps/list.json` unchanged.
