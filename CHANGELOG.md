@@ -6,6 +6,14 @@ referenced by `hds.ngo` service-info → `assets.definitions`. The `version` fie
 
 ## Unreleased
 
+## 2026-12-07.1
+
+- `apps/list.json`: **Cycle Intelligence is back on prod** (perki, 2026-12-07), now on its own domain:
+  `cycle-intelligence` (opens `https://app.cycleintelligence.com/app/`) and `cycle-intelligence-monitor`, both with
+  `origins: ["https://app.cycleintelligence.com"]`. Manifests unchanged
+  (healthdatasafe.github.io/tbouchard-cycle-intelligence/). They were dropped in 2026-11-12.1 (demo only) and waited
+  for this domain (2026-12-02).
+
 - `apps/list.json` 2026-12-02.1: the `bridge-cyclefeminin` entry is named "Cyclefeminin" (was lowercase
   "cyclefeminin") in its `name`, `description` and `consentMessage`, as the consent and "Welcome back" screens show
   it. Ids unchanged.
