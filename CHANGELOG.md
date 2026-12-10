@@ -6,6 +6,14 @@ referenced by `hds.ngo` service-info → `assets.definitions`. The `version` fie
 
 ## Unreleased
 
+## 2026-12-10.1
+
+- `apps/list.json`: new file importer `bridge-marquette-nfppro` ("Marquette NFP Pro"): imports the app's CSV chart
+  export, opened embedded at `https://bridge-cycles-files.hds.ngo/marquette` (bridge-cycles-files `1c2892e`).
+  Permissions at `manage`: the `app-marquette-nfppro` tree (raw days, raw cycles, day notes) and the eleven items the
+  adapter writes. Placeholder icon (a plain "M") until a real one is supplied. No `statusStreamId`: the data model has
+  no `sync-status-*` leaf for it yet.
+
 ## 2026-12-07.1
 
 - `apps/list.json`: **Cycle Intelligence is back on prod** (perki, 2026-12-07), now on its own domain:
